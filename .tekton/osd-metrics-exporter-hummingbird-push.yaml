@@ -23,13 +23,13 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/osd-metrics-exporter-tenant/openshift/osd-metrics-exporter:{{revision}}-hummingbird
+    value: quay.io/redhat-user-workloads/osd-metrics-exporter-tenant/openshift/osd-metrics-exporter-hummingbird:{{revision}}
   - name: dockerfile
     value: build/Dockerfile.hummingbird
   - name: path-context
     value: .
   taskRunTemplate:
-    serviceAccountName: build-pipeline-osd-metrics-exporter
+    serviceAccountName: build-pipeline-osd-metrics-exporter-hummingbird
   workspaces:
   - name: git-auth
     secret:
