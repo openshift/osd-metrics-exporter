@@ -24,7 +24,7 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/osd-metrics-exporter-tenant/openshift/osd-metrics-exporter:on-pr-{{revision}}-hummingbird
+    value: quay.io/redhat-user-workloads/osd-metrics-exporter-tenant/openshift/osd-metrics-exporter-hummingbird:on-pr-{{revision}}
   - name: image-expires-after
     value: 5d
   - name: dockerfile
@@ -32,7 +32,7 @@ spec:
   - name: path-context
     value: .
   taskRunTemplate:
-    serviceAccountName: build-pipeline-osd-metrics-exporter
+    serviceAccountName: build-pipeline-osd-metrics-exporter-hummingbird
   workspaces:
   - name: git-auth
     secret:
